@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/carry0987/Vylux-SDK-JS/compare/v1.0.0...v1.0.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **biome:** reorder file ignore patterns ([f6684f2](https://github.com/carry0987/Vylux-SDK-JS/commit/f6684f21f8904eddaf6d87649c9f0be793ac5f44))
+
 ## 1.0.0 (2026-12-14)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@carry0987/vylux-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Server-side Node.js SDK for Vylux media processing",
   "type": "module",
   "main": "./dist/index.cjs",
